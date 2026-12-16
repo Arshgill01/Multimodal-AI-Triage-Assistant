@@ -147,3 +147,7 @@ cd frontend && npm run build  # type-checks everything
 ```
 
 The smoke test (`./smoke.sh`) is the best integration-level verification. It exercises all three services end-to-end.
+
+## Code of Conduct
+
+This project adheres to the [Contributor Covenant Code of Conduct](CODE_OF_CONDUCT.md). By participating, you are expected to uphold this code.
